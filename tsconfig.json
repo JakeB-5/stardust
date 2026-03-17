@@ -1,0 +1,30 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "composite": false,
+    "incremental": false
+  },
+  "references": [
+    { "path": "packages/core" },
+    { "path": "packages/validation" },
+    { "path": "packages/crypto" },
+    { "path": "packages/logging" },
+    { "path": "packages/http" },
+    { "path": "packages/router" },
+    { "path": "packages/db" },
+    { "path": "packages/cache" },
+    { "path": "packages/queue" },
+    { "path": "packages/events" },
+    { "path": "packages/auth" },
+    { "path": "packages/realtime" },
+    { "path": "packages/storage" },
+    { "path": "packages/mail" },
+    { "path": "packages/graphql" },
+    { "path": "packages/ratelimit" },
+    { "path": "packages/metrics" },
+    { "path": "packages/ai" },
+    { "path": "packages/cli" },
+    { "path": "packages/testing" },
+    { "path": "packages/ui" }
+  ]
+}

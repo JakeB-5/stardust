@@ -1,0 +1,35 @@
+{
+  "name": "api-starter",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Stardust API starter template",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "start": "node dist/index.js",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "clean": "rm -rf dist coverage .turbo"
+  },
+  "dependencies": {
+    "@stardust/core": "workspace:*",
+    "@stardust/http": "workspace:*",
+    "@stardust/router": "workspace:*",
+    "@stardust/db": "workspace:*",
+    "@stardust/auth": "workspace:*",
+    "@stardust/logging": "workspace:*",
+    "@stardust/validation": "workspace:*",
+    "@stardust/cache": "workspace:*",
+    "@stardust/queue": "workspace:*",
+    "@stardust/events": "workspace:*",
+    "@stardust/metrics": "workspace:*",
+    "@stardust/ratelimit": "workspace:*"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0",
+    "tsup": "^8.3.0",
+    "vitest": "^2.1.0"
+  }
+}

@@ -25,6 +25,10 @@
     { "path": "packages/ai" },
     { "path": "packages/cli" },
     { "path": "packages/testing" },
-    { "path": "packages/ui" }
+    { "path": "packages/ui" },
+    { "path": "apps/api-starter" },
+    { "path": "apps/web-starter" },
+    { "path": "apps/admin-dashboard" },
+    { "path": "apps/docs-site" }
   ]
 }
